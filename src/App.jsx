@@ -241,7 +241,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
   return (
     <>
       <main>
-        <section className="bg-yellow-400">
+        <section className="bg-yellow-400 relative">
           <div className="container mx-auto py-5 h-100 gap-y-100">
             <div>
               <h1 className="text-white text-5xl font-bold mt-5 pt-5">Are you starving?</h1>
@@ -268,7 +268,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
                 
               </div>
               <div>
-                <img className="absolute right-35 bottom-39 w-80 h-70" src="./images/ImageBase.png" alt="pickup icon" />
+                <img className="absolute right-35 bottom-0 w-80 h-70" src="./images/ImageBase.png" alt="pickup icon" />
               </div>           
             </div>   
           </div>      
