@@ -7,6 +7,7 @@ function Popularitemlist(props) {
    
      const navigate = useNavigate();
      const handleOrder = () => {
+      
         navigate(`/SelectedPopularitem/${props.id}`, { state: props });
      };
     

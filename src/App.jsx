@@ -112,7 +112,7 @@ function App() {
 
     }
   ]
-  const popularitems = popular.map(popular => <Popularitemlist key={popular.id} snap={popular.snap} dish={popular.dish} location={popular.location} description={popular.description} price={popular.price}/>)
+  const popularitems = popular.map(popular => <Popularitemlist key={popular.id} id={popular.id} snap={popular.snap} dish={popular.dish} location={popular.location} description={popular.description} price={popular.price}/>)
   
   const restaurant = [
     {
@@ -262,7 +262,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
                               
                 </div>
                 <div className="border-t border-gray-200 pl-2 ">    
-                  <input class="placeholder-shown:border-gray-500  bg-gray-200 mt-2 py-2 my-1 pl-2 rounded-lg w-80" placeholder="Enter your address" />    
+                  <input className="placeholder-shown:border-gray-500  bg-gray-200 mt-2 py-2 my-1 pl-2 rounded-lg w-80" placeholder="Enter your address" />    
                   <button className="bg-orange-500 ml-5 px-5 py-2 text-white rounded-md w-35">Find Food</button>     
                 </div>
                 
@@ -365,7 +365,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
                         <button className="flex items-center gap-2 px-4 py-4 text-white font-semibold bg-orange-500 rounded-lg shadow-md w-80 flex justify-center" >Proceed to order <img src="./icons/righticon.png" alt="" /></button>
                       </div>
                     </div>                    
-                    <div class="col-span-2">
+                    <div className="col-span-2">
                       <img src="./images/Crispy.png" alt="" />
                     </div>                    
                   </article>                  
@@ -374,7 +374,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
               <div className="container mx-auto flex items-center justify-center pt-7 ">
                 <div className="bg-white mt-9 rounded-2xl shadow-md px-5 py-5  flex items-center justify-center gap-12 inline-block ">
                   <article className="grid grid-cols-3">
-                    <div class="col-span-2">
+                    <div className="col-span-2">
                       <img src="./images/fried.png" alt="" />
                     </div>
                     <div className='grid grid-cols pl-3	'>
@@ -403,7 +403,7 @@ const categoriesitems = categories.map(categories => <Categorieslist key={catego
                         <button className="flex items-center gap-2 px-4 py-4 text-white font-semibold bg-orange-500 rounded-lg shadow-md w-80 flex justify-center" >Proceed to order <img src="./icons/righticon.png" alt="" /></button>
                       </div>
                     </div>                    
-                    <div class="col-span-2">
+                    <div className="col-span-2">
                       <img src="./images/spicypizza.png" alt="" />
                     </div>                    
                   </article>                  

@@ -8,13 +8,17 @@ import SelectedPopularitem from './routes/SelectedPopularitem.jsx';
 
 
 
+
 createRoot(document.getElementById('root')).render(
+  
   <BrowserRouter>
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<App />} />
         <Route path="/SelectedPopularitem/:id" element={<SelectedPopularitem />}/>
+        
       </Route>
     </Routes>
-  </BrowserRouter>,
+  </BrowserRouter>
+  
 )

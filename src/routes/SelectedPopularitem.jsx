@@ -1,9 +1,11 @@
 import React from 'react'
-import { useLocation } from 'react-router-dom';
+import { useLocation} from 'react-router-dom';
+import { Navigate } from 'react-router-dom';
 
 function SelectedPopularitem() {
    const location = useLocation();
   const popularItem = location.state;
+ 
 
   return (
     <>
